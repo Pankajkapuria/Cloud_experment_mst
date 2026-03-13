@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fade In Fade Out Example</title>
+
+<style>
+#box{
+    width:200px;
+    height:200px;
+    background-color:skyblue;
+    margin:20px;
+    opacity:1;
+    transition: opacity 1s;
+}
+</style>
+
+</head>
+<body>
+
+<!-- simple navigation links -->
+<p>
+  <a href="about.html">About</a> |
+  <a href="contact.html">Contact</a> |
+  <a href="2.html">Home</a>
+</p>
+
+<button onclick="fade()">Fade In / Fade Out</button>
+
+<div id="box"></div>
+
+<script>
+function fade(){
+    var x = document.getElementById("box");
+
+    if(x.style.opacity == 0){
+        x.style.opacity = 1;
+    }else{
+        x.style.opacity = 0;
+    }
+}
+</script>
+
+</body>
+</html>
